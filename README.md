@@ -21,8 +21,8 @@ Trabalhei cerca de 7 anos na indústria com qualidade e ensaios elétricos em tr
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [**ArenaHub**](https://github.com/Gabriel-Srs/ArenaHub) 🏆 | Aplicação web de agendamento de quadras esportivas, feita em equipe de 8 para um cliente real. **1º lugar no Trabalho Interdisciplinar da PUC Minas** (certificado e fotos no repositório). | React · Node.js · Supabase |
 | [**UrbanDrive**](https://github.com/Gabriel-Srs/UrbanDrive) | Sistema de console para aluguel de veículos e gestão de frotas, feito em dupla em 4 sprints: POO, testes automatizados e diagrama UML. | C# · .NET |
-| **ArenaHub** | Plataforma web de reservas de quadras esportivas, feita em equipe de 8 com cliente real. **1º lugar na Premiação de Trabalhos Interdisciplinares da PUC Minas.** *(repositório privado da universidade)* | JavaScript · Supabase |
 | [**Smart Finance**](https://github.com/Gabriel-Srs/2025-1-p1-tiaw-gestaofinanceira) | Aplicação web de controle de finanças pessoais, em grupo. | JavaScript · Node.js |
 | [**BHturi**](https://github.com/Gabriel-Srs/projeto-diw-turismo-bh) | Meu primeiro projeto da faculdade: guia de pontos turísticos de BH com CRUD e gráficos. | JavaScript · Chart.js |
 
